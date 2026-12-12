@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fb">
+  <meta name="description" content="결제일기 앱의 개인정보 수집, 이용, 보관 및 삭제에 관한 안내입니다.">
+  <title>결제일기 개인정보 처리방침</title>
+  <style>
+    :root { color-scheme: light dark; --bg:#f6f8fb; --paper:#fff; --ink:#20242b; --muted:#5e6875; --line:#e3e8ef; --brand:#2767d8; --soft:#edf4ff; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#11151b; --paper:#1a2029; --ink:#edf1f7; --muted:#aab4c2; --line:#303947; --brand:#8bb5ff; --soft:#202d40; } }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif; line-height:1.8; }
+    main { max-width:820px; margin:0 auto; padding:36px 18px 72px; }
+    article { background:var(--paper); border:1px solid var(--line); border-radius:22px; padding:clamp(22px,5vw,52px); box-shadow:0 12px 40px #1527440b; }
+    .eyebrow { color:var(--brand); font-weight:700; letter-spacing:.04em; margin:0 0 8px; }
+    h1 { font-size:clamp(27px,5vw,38px); line-height:1.3; margin:0; letter-spacing:-.04em; }
+    .date,.muted { color:var(--muted); }
+    .date { margin:12px 0 26px; font-size:14px; }
+    .summary { background:var(--soft); border-radius:16px; padding:18px 20px; margin:0 0 28px; }
+    h2 { font-size:20px; line-height:1.45; margin:32px 0 10px; letter-spacing:-.02em; }
+    p,li { font-size:15px; }
+    p { margin:8px 0 12px; }
+    ul { padding-left:22px; margin:8px 0 14px; }
+    li+li { margin-top:5px; }
+    table { width:100%; border-collapse:collapse; margin:14px 0 18px; font-size:14px; }
+    th,td { border-bottom:1px solid var(--line); padding:10px 8px; text-align:left; vertical-align:top; }
+    th { color:var(--muted); font-weight:650; }
+    a { color:var(--brand); overflow-wrap:anywhere; }
+    .contact { padding:16px 18px; border:1px solid var(--line); border-radius:14px; }
+    footer { color:var(--muted); text-align:center; font-size:13px; padding-top:18px; }
+    @media(max-width:600px) { main { padding:12px 10px 40px; } article { border-radius:16px; padding:24px 18px; } table,tbody,tr,th,td { display:block; } thead { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); } td { border:0; padding:5px 0; } tr { border-bottom:1px solid var(--line); padding:9px 0; } td:first-child { font-weight:700; } }
+  </style>
+</head>
+<body>
+<main>
+  <article>
+    <p class="eyebrow">결제일기 · PRIVACY</p>
+    <h1>개인정보 처리방침</h1>
+    <p class="date">시행일: 2026년 12월 12일</p>
+
+    <div class="summary">
+      <strong>요약</strong><br>
+      결제일기는 카드 결제 알림과 사용자가 입력한 카드·결제 정보를 기기 안에서 가계부 기능에 사용합니다. 알림 원문은 개발자 서버로 보내지 않습니다. Google Drive 백업은 사용자가 계정을 연결하고 백업을 켠 경우에만 Google 계정의 앱 전용 데이터 공간에 저장됩니다.
+    </div>
+
+    <h2>1. 운영자 및 적용 범위</h2>
+    <p>이 방침은 Android 앱 <strong>결제일기</strong>(카드 결제일 가계부)에 적용됩니다. 운영자는 개인 개발자 <strong>weduls</strong>입니다. 앱은 회원 계정을 만들거나 개발자 자체 서버에 개인정보를 저장하지 않습니다.</p>
+
+    <h2>2. 처리하는 정보와 목적</h2>
+    <table>
+      <thead><tr><th>정보</th><th>처리 목적 및 보관</th></tr></thead>
+      <tbody>
+        <tr><td>카드 정보</td><td>카드사, 카드 식별을 위한 일부 숫자 또는 표시 이름, 사용자가 정한 별칭, 결제일과 이용 기간을 기기 안에 저장해 카드별 결제 금액을 계산합니다. 사용자가 삭제하거나 앱 데이터를 지울 때까지 보관합니다.</td></tr>
+        <tr><td>결제 내역</td><td>승인·취소 구분, 금액, 승인 시각, 가맹점명, 할부 정보와 원본 알림 문구를 기기 안에 저장해 내역 확인, 결제 예정액 계산 및 취소 연결에 사용합니다. 사용자가 내역을 삭제하거나 앱 데이터를 지울 때까지 보관합니다.</td></tr>
+        <tr><td>결제 알림</td><td>알림 접근을 허용한 경우, 앱에 포함된 카드사·문자 앱 목록에 있는 알림 중 결제 승인·취소 문구와 원화 금액이 확인되는 알림만 처리합니다. 알림 앱 패키지 이름, 알림 제목·본문 및 수신 시각은 내역을 만들고 확인하는 데 쓰이며 기기 안에서 처리됩니다. 해석되지 않은 알림 원문은 수정할 수 있도록 최대 30일 보관 후 자동 삭제합니다.</td></tr>
+        <tr><td>앱 설정</td><td>알림·백업 설정과 카드별 표시 상태 등을 기기 안에 저장해 사용자의 선택을 적용합니다.</td></tr>
+      </tbody>
+    </table>
+    <p>앱은 카드번호 전체, CVC, 카드 비밀번호, 은행 로그인 비밀번호를 요구하지 않습니다. 카드 식별에는 카드 알림과 대조할 일부 숫자 또는 표시 이름만 사용합니다. 알림 접근을 허용하지 않아도 사용자가 직접 카드와 결제 내역을 입력할 수 있습니다.</p>
+
+    <h2>3. 알림 접근 권한</h2>
+    <p>Android 설정에서 알림 접근을 허용하면 결제일기는 결제 알림을 자동으로 기록하기 위해 알림에 접근합니다. 앱은 허용 목록에 없는 앱의 알림을 저장하지 않으며, 결제 알림 조건에 맞지 않는 내용은 수집 대기열에 넣지 않습니다. SMS 읽기 권한은 요청하지 않습니다.</p>
+    <p>알림 접근을 끄려면 휴대폰의 <strong>설정 → 알림 접근</strong>에서 결제일기의 권한을 해제하세요. 이후 도착하는 알림은 처리하지 않습니다. 이미 저장된 결제 내역과 대기 내역은 별도로 삭제해야 합니다.</p>
+
+    <h2>4. Google Drive 백업 및 제3자 처리</h2>
+    <p>Google Drive 연결과 백업은 선택 기능입니다. 사용자가 Google 계정을 연결하고 백업을 실행하거나 자동 백업을 설정한 경우에만 카드 정보, 결제 내역 및 백업 가능한 설정을 Google Drive의 <code>appDataFolder</code>(앱 전용 데이터 공간)에 전송합니다. 앱은 Drive의 다른 파일을 열람하지 않습니다. Google 로그인 이메일 주소를 앱이 읽거나 저장하지 않습니다.</p>
+    <ul>
+      <li>백업에는 알림 원문이 포함되지 않습니다.</li>
+      <li>백업 암호화를 켜고 직접 백업할 때는 사용자가 정한 비밀번호로 기기에서 암호화한 뒤 전송합니다. 비밀번호는 앱에 저장하지 않습니다. 비밀번호를 잊으면 암호화된 백업을 복원할 수 없습니다.</li>
+      <li>암호화를 끈 백업은 앱에서 별도로 암호화하지 않은 상태로 Google Drive에 저장됩니다. 자동 백업은 백그라운드에서 비밀번호를 받을 수 없으므로 암호화를 켜면 자동 백업이 진행되지 않습니다.</li>
+      <li>같은 날짜에 다시 백업하면 해당 날짜의 파일을 교체하며, 앱은 최근 백업 최대 5개를 유지하고 오래된 파일을 정리합니다.</li>
+    </ul>
+    <p>Google은 로그인 및 Drive 저장을 제공하는 서비스 제공자이며, Google의 개인정보 처리에는 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>이 적용됩니다. Google 계정 설정에서 결제일기의 접근 권한을 취소할 수 있습니다. 권한 취소만으로 이미 저장된 Drive 백업이 삭제되지는 않습니다. Drive 웹사이트의 <strong>설정 → 앱 관리 → 결제일기 → 옵션 → 숨겨진 앱 데이터 삭제</strong>에서 Drive 앱 전용 데이터를 삭제할 수 있습니다. 앱은 Drive 백업 파일을 개발자 서버에 복사해 보관하지 않습니다.</p>
+    <p>Google Drive 연결을 끊거나 백업 주기를 ‘끄기’로 바꾸면 이후 새 백업을 중단할 수 있습니다. 이미 만들어진 백업은 위 안내에 따라 별도로 삭제해야 합니다.</p>
+
+    <h2>5. 보관 기간과 삭제 방법</h2>
+    <ul>
+      <li>처리되지 않은 알림 원문: 수신 시각부터 최대 30일이며 기간이 지나면 앱이 자동 삭제합니다.</li>
+      <li>카드·결제 내역과 설정: 사용자가 앱에서 삭제하거나 Android 설정에서 앱 데이터를 삭제할 때까지 기기 안에 보관합니다. 앱을 삭제하면 기기 안의 앱 데이터도 삭제됩니다.</li>
+      <li>Google Drive 백업: 최근 최대 5개를 유지하며 사용자가 앱 데이터 공간을 삭제하거나 Google 계정을 삭제할 때까지 보관됩니다. 기기에서 앱만 삭제해도 Drive 백업은 남을 수 있습니다.</li>
+    </ul>
+    <p>결제 내역은 카드 상세 화면에서 개별 삭제할 수 있습니다. Drive 백업 삭제는 <a href="https://drive.google.com/drive/settings">Google Drive 설정의 앱 관리</a>에서 결제일기를 찾아 ‘숨겨진 앱 데이터 삭제’를 선택하세요. 앱 접근 권한 해제와 백업 삭제는 별개의 작업입니다. 메뉴 이름과 위치는 Google의 변경에 따라 달라질 수 있습니다.</p>
+
+    <h2>6. 안전성 확보</h2>
+    <p>기기 내 정보는 Android 앱 전용 저장 공간에 두고, Android의 앱 샌드박스와 화면 잠금 등 운영체제 보안 기능을 이용합니다. 앱은 알림 원문, 카드 식별 정보와 결제 금액을 진단 로그에 기록하지 않습니다. 기기 내 데이터베이스 자체를 앱 별도 비밀번호로 암호화하지는 않습니다. 백업 파일 암호화는 사용자가 선택할 수 있습니다.</p>
+
+    <h2>7. 이용자의 요청</h2>
+    <p>개인정보 열람, 정정, 삭제, 처리 중단 또는 개인정보 관련 문의는 아래 이메일로 요청할 수 있습니다. 기기 안의 정보는 앱의 개별 삭제 기능 또는 Android의 앱 데이터 삭제로 지울 수 있습니다. Drive 백업 삭제는 5항의 방법을 이용할 수 있습니다.</p>
+
+    <h2>8. 아동의 개인정보</h2>
+    <p>결제일기는 아동을 대상으로 설계되지 않았으며, 아동을 대상으로 개인정보를 별도로 수집하지 않습니다.</p>
+
+    <h2>9. 방침 변경</h2>
+    <p>앱의 데이터 처리 방식이나 관련 법령이 바뀌면 이 페이지에 변경 내용과 시행일을 게시합니다.</p>
+
+    <h2>10. 문의</h2>
+    <div class="contact">
+      <strong>개발자:</strong> weduls (결제일기)<br>
+      <strong>개인정보 문의:</strong> <a href="mailto:rokking2@gmail.com">rokking2@gmail.com</a>
+    </div>
+  </article>
+  <footer>결제일기 개인정보 처리방침 · 시행일 2026년 12월 12일</footer>
+</main>
+</body>
+</html>
