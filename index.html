@@ -37,11 +37,11 @@
   <article>
     <p class="eyebrow">결제일기 · PRIVACY</p>
     <h1>개인정보 처리방침</h1>
-    <p class="date">시행일: 2026년 12월 12일</p>
+    <p class="date">시행일: 2026년 12월 13일</p>
 
     <div class="summary">
       <strong>요약</strong><br>
-      결제일기는 카드 결제 알림과 사용자가 입력한 카드·결제 정보를 기기 안에서 가계부 기능에 사용합니다. 알림 원문은 개발자 서버로 보내지 않습니다. Google Drive 백업은 사용자가 계정을 연결하고 백업을 켠 경우에만 Google 계정의 앱 전용 데이터 공간에 저장됩니다.
+      결제일기는 카드 결제 알림과 사용자가 입력한 카드·결제 정보를 기기 안에서 가계부 기능에 사용합니다. 알림 원문과 거래 내역은 광고 SDK로 보내지 않습니다. 홈 화면 하단에 Google AdMob 배너 광고가 표시되며, 광고 제공에 필요한 기기 정보는 Google Mobile Ads SDK를 통해 처리됩니다. Google Drive 백업은 사용자가 계정을 연결하고 백업을 켠 경우에만 Google 계정의 앱 전용 데이터 공간에 저장됩니다.
     </div>
 
     <h2>1. 운영자 및 적용 범위</h2>
@@ -63,7 +63,7 @@
     <p>Android 설정에서 알림 접근을 허용하면 결제일기는 결제 알림을 자동으로 기록하기 위해 알림에 접근합니다. 앱은 허용 목록에 없는 앱의 알림을 저장하지 않으며, 결제 알림 조건에 맞지 않는 내용은 수집 대기열에 넣지 않습니다. SMS 읽기 권한은 요청하지 않습니다.</p>
     <p>알림 접근을 끄려면 휴대폰의 <strong>설정 → 알림 접근</strong>에서 결제일기의 권한을 해제하세요. 이후 도착하는 알림은 처리하지 않습니다. 이미 저장된 결제 내역과 대기 내역은 별도로 삭제해야 합니다.</p>
 
-    <h2>4. Google Drive 백업 및 제3자 처리</h2>
+    <h2>4. Google Drive 백업, 광고 SDK 및 제3자 처리</h2>
     <p>Google Drive 연결과 백업은 선택 기능입니다. 사용자가 Google 계정을 연결하고 백업을 실행하거나 자동 백업을 설정한 경우에만 카드 정보, 결제 내역 및 백업 가능한 설정을 Google Drive의 <code>appDataFolder</code>(앱 전용 데이터 공간)에 전송합니다. 앱은 Drive의 다른 파일을 열람하지 않습니다. Google 로그인 이메일 주소를 앱이 읽거나 저장하지 않습니다.</p>
     <ul>
       <li>백업에는 알림 원문이 포함되지 않습니다.</li>
@@ -73,6 +73,9 @@
     </ul>
     <p>Google은 로그인 및 Drive 저장을 제공하는 서비스 제공자이며, Google의 개인정보 처리에는 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>이 적용됩니다. Google 계정 설정에서 결제일기의 접근 권한을 취소할 수 있습니다. 권한 취소만으로 이미 저장된 Drive 백업이 삭제되지는 않습니다. Drive 웹사이트의 <strong>설정 → 앱 관리 → 결제일기 → 옵션 → 숨겨진 앱 데이터 삭제</strong>에서 Drive 앱 전용 데이터를 삭제할 수 있습니다. 앱은 Drive 백업 파일을 개발자 서버에 복사해 보관하지 않습니다.</p>
     <p>Google Drive 연결을 끊거나 백업 주기를 ‘끄기’로 바꾸면 이후 새 백업을 중단할 수 있습니다. 이미 만들어진 백업은 위 안내에 따라 별도로 삭제해야 합니다.</p>
+    <h3>Google AdMob 광고</h3>
+    <p>앱은 홈 화면 하단에 배너 광고를 표시하기 위해 Google Mobile Ads SDK(AdMob)를 사용합니다. 광고 요청이 가능한 경우 SDK는 광고 제공과 측정, 사기 방지 및 보안을 위해 IP 주소(대략적인 위치 추정에 사용될 수 있음), 광고 ID·앱 세트 ID 등 기기 식별자, 앱 및 광고 상호작용 정보, 진단·성능 정보를 자동으로 수집하고 Google 및 광고 서비스 제공자와 공유할 수 있습니다. 이 정보는 전송 중 TLS로 암호화됩니다. 자세한 내용은 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a> 및 <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=ko">Google Mobile Ads 데이터 공개 안내</a>를 확인하세요.</p>
+    <p>결제일기는 카드 정보, 결제 내역, 알림 원문을 광고 SDK에 전달하지 않고 광고 맞춤 타겟팅에 사용하지 않습니다. 광고 SDK에는 거래 내역 기반의 맞춤 타겟팅 정보를 보내지 않습니다. 사용자는 Android의 광고·개인정보 설정에서 광고 ID를 관리할 수 있으며, Google의 동의 절차가 필요한 지역에서는 동의 양식과 앱의 광고 개인정보 설정 메뉴를 통해 선택을 관리할 수 있습니다.</p>
 
     <h2>5. 보관 기간과 삭제 방법</h2>
     <ul>
@@ -100,7 +103,7 @@
       <strong>개인정보 문의:</strong> <a href="mailto:rokking2@gmail.com">rokking2@gmail.com</a>
     </div>
   </article>
-  <footer>결제일기 개인정보 처리방침 · 시행일 2026년 12월 12일</footer>
+  <footer>결제일기 개인정보 처리방침 · 시행일 2026년 12월 13일</footer>
 </main>
 </body>
 </html>
