@@ -6,4 +6,4 @@ Static GitHub Pages site for the Android app 결제일기.
 - Repository visibility: public
 - The published Pages website is public so Play Console reviewers and users can open it without signing in.
 
-The policy describes the current app behavior: notification-based payment capture is processed on-device; optional Google Drive backups use the Drive `appDataFolder` scope; raw notification text is excluded from backups.
+The policy describes the current app behavior: notification-based payment capture is processed on-device, card and payment data never leave the device (no cloud backup in the current version), and the only network use is the Google AdMob home banner.
